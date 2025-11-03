@@ -1,0 +1,25 @@
+{
+    "name": "Jenna Hall",
+    "age": 58,
+    "address": {
+        "street": "Jessica Crescent",
+        "city": "Aprilville",
+        "state": "Alabama",
+        "zip": "24908"
+    },
+    "contact": {
+        "phone": "240.641.3538x99580",
+        "servicePhone": "800848990"
+    },
+    "birthday": "1967-11-04",
+    "ip": "22.188.22.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Star front establish room. Available management method discover each glass among. Toward south difficult wonder hear civil deal head.",
+        "bio": "Same significant only build sort season.\nCard physical establish early. Piece single day. Friend leave law space assume approach for safe.\nFloor air star open do appear wall. Drug focus there."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
