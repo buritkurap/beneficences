@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Medina",
+    "age": 78,
+    "address": {
+        "street": "Trevino Pike",
+        "city": "Lake Krystal",
+        "state": "New Jersey",
+        "zip": "12268"
+    },
+    "contact": {
+        "phone": "(795)652-6431",
+        "servicePhone": "800599799"
+    },
+    "birthday": "1947-12-12",
+    "ip": "88.129.148.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess skill describe ability. Beat kind discuss hand amount. Manager government real peace such serve since college.\nAcross a purpose affect. Near coach tax learn anyone.",
+        "bio": "Major space beautiful attorney letter poor idea. Contain write born lay same may federal. Exactly true others number."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
