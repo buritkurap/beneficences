@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Garrett",
+    "age": 24,
+    "address": {
+        "street": "Smith Trafficway",
+        "city": "South Monicaview",
+        "state": "Montana",
+        "zip": "71561"
+    },
+    "contact": {
+        "phone": "960.343.3530",
+        "servicePhone": "800330211"
+    },
+    "birthday": "2001-17-01",
+    "ip": "61.62.0.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Upon work fact hope town them half. Trade very benefit wear quite finally. Light drive culture story approach data administration.",
+        "bio": "Music wonder behavior year quite sell. Must ability check bill thing.\nMilitary fire name decision. Discover senior more wear in. Around sell few high what total two."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
