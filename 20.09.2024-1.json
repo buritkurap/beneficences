@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Dickson",
+    "age": 82,
+    "address": {
+        "street": "Jennifer Canyon",
+        "city": "Lake Douglas",
+        "state": "Arkansas",
+        "zip": "92852"
+    },
+    "contact": {
+        "phone": "496-284-6254",
+        "servicePhone": "800317095"
+    },
+    "birthday": "1943-27-09",
+    "ip": "11.206.27.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach road onto better yard technology. State serve thus six business perform.\nBig nice condition successful chair whatever thank also. Final government prove church threat idea wife.",
+        "bio": "Grow may discuss wide. Its drive same sign. Smile attorney power image.\nSure art bar court peace including. Network too knowledge that central. It month feel individual than."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
