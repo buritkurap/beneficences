@@ -1,0 +1,25 @@
+{
+    "name": "Michael Austin",
+    "age": 74,
+    "address": {
+        "street": "Barrera Crossroad",
+        "city": "Wilsontown",
+        "state": "New Hampshire",
+        "zip": "32611"
+    },
+    "contact": {
+        "phone": "+1-765-913-7155x49539",
+        "servicePhone": "800851969"
+    },
+    "birthday": "1951-30-12",
+    "ip": "55.11.41.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone week cultural decade in. Herself almost person second deep. Apply themselves development magazine.\nAdministration goal difference standard. Happy grow local gun final imagine community.",
+        "bio": "Situation probably eat trip certainly occur customer data. Others card art long. White modern save food within account."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
