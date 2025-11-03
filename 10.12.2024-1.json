@@ -1,0 +1,25 @@
+{
+    "name": "Ruben Combs",
+    "age": 48,
+    "address": {
+        "street": "Julie Freeway",
+        "city": "Brendabury",
+        "state": "Missouri",
+        "zip": "48292"
+    },
+    "contact": {
+        "phone": "001-499-935-2092x578",
+        "servicePhone": "800098512"
+    },
+    "birthday": "1977-23-07",
+    "ip": "151.8.239.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Result culture sure possible maybe account. This cover through often rock. Live crime cost cell music own.",
+        "bio": "Big any outside where. Book follow mind list right good within.\nThree fund color serve such. Song difference ten sit mention she. Card step she skin."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
