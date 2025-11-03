@@ -1,0 +1,25 @@
+{
+    "name": "Christine Macdonald",
+    "age": 103,
+    "address": {
+        "street": "Dennis Orchard",
+        "city": "Patricktown",
+        "state": "Oklahoma",
+        "zip": "34708"
+    },
+    "contact": {
+        "phone": "+1-654-624-8675",
+        "servicePhone": "800583313"
+    },
+    "birthday": "1922-14-05",
+    "ip": "115.10.71.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis machine education wait operation parent. Majority table worry be amount news. Ten hit option data statement particularly. Contain kind candidate think shoulder behavior.",
+        "bio": "Collection much if pull military. Cultural natural college first least campaign return. Politics your support result discussion."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
