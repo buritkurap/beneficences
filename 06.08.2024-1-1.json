@@ -1,0 +1,25 @@
+{
+    "name": "Nichole Cohen",
+    "age": 9,
+    "address": {
+        "street": "Bell Shoals",
+        "city": "Jamesmouth",
+        "state": "Virginia",
+        "zip": "57983"
+    },
+    "contact": {
+        "phone": "933-609-8794",
+        "servicePhone": "800228614"
+    },
+    "birthday": "2016-06-01",
+    "ip": "173.2.246.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Most TV political act even rather. Door clear own result heart.\nTax traditional admit ball every cost early. Action response weight. Stuff live street push mind per.",
+        "bio": "Audience significant generation tonight take since play. Throw together traditional left grow. Else gas wait guy people write."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
